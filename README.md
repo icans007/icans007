@@ -3,6 +3,7 @@
 <code>icans007@GitHub:~$ cat README.md</code>
 
 <p align="center">
+  <img src="assets/banner.png" alt="M. Ichsan Ali" />
   <a href="#tentang-saya">Tentang</a> •
   <a href="#yang-saya-kerjakan">Yang Saya Kerjakan</a> •
   <a href="#proyek">Proyek</a> •
@@ -23,47 +24,32 @@
 
 <a name="tentang-saya"></a>
 
-## 👋 Hai, saya M. Ichsan Ali
+<img src="assets/foto.png" width="270" align="left" alt="Foto M. Ichsan Ali" />
+<img src="assets/about.svg" width="500" alt="Hai, saya Ichsan!" />
 
+<br clear="all" />
+
+<img src="assets/into.svg" width="500" align="left" alt="Apa yang saya minati?" />
+<br />
+<img src="assets/terminal.svg" width="270" align="right" alt="profile.py" />
+
+<br clear="all" />
+
+<br /><br />
 > [!NOTE]
-> Mahasiswa **Informatika** di **Universitas Dinamika Bangsa, Jambi**. Saya tertarik pada
-> **Data Science, Deep Learning, Image Processing, dan Cloud Computing**. Saya suka
-> mengubah data jadi insight dan membangun proyek yang benar-benar bisa dipakai, dari
-> analisis data sampai aplikasi web. Saat ini **terbuka untuk magang** 🚀
+> Saya selalu penasaran bagaimana data bisa **bercerita** dan bagaimana mesin bisa
+> **belajar** darinya. Rasa penasaran itu yang membawa saya ke **Data Science**
+> dan **Deep Learning**. Saya menghabiskan waktu luang untuk **mengutak-atik data**,
+> mencoba ide baru, dan **membangun proyek kecil**. Dari setiap proyek, saya
+> **belajar sesuatu yang baru**.
 
 ---
 
 <a name="yang-saya-kerjakan"></a>
 
-## 🔭 Yang Saya Kerjakan
-
-- 💅 **The Nail Palace**: aplikasi web reservasi studio nail art (capstone Asah 2026). Saya di sisi **Data Science**: analisis data reservasi dan dashboard.
-- 🧠 Mendalami **Deep Learning** dan **Image Processing**
-- ☁️ Belajar **Cloud Computing**
-
-## 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0066ff?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-0066ff?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-0066ff?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-0066ff?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-0066ff?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-0066ff?style=for-the-badge&logo=git&logoColor=white" />
+<p align="center">
+  <img src="assets/what-i-do.svg" width="100%" alt="Yang saya kerjakan" />
 </p>
-
----
-
-<a name="proyek"></a>
-
-## 📂 Proyek
-
-| Proyek | Deskripsi |
-|--------|-----------|
-| [datasciencs-nail-art](https://github.com/icans007/datasciencs-nail-art) | Analisis data reservasi untuk The Nail Palace (Python, Jupyter) |
-| [undangan](https://github.com/icans007/undangan) | Website undangan digital (HTML) |
-
-## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=icans007&show_icons=true&hide_border=true&icon_color=0066ff&title_color=0066ff" alt="GitHub Stats" />
@@ -72,19 +58,31 @@
 
 ---
 
+<a name="proyek"></a>
+
+<h3 align="center">📂 Proyek</h3>
+
+| Proyek | Deskripsi |
+|--------|-----------|
+| [datasciencs-nail-art](https://github.com/icans007/datasciencs-nail-art) | Analisis data reservasi untuk The Nail Palace (capstone Asah 2026) |
+| [undangan](https://github.com/icans007/undangan) | Website undangan digital (HTML) |
+
+---
+
 <a name="kontak"></a>
 
-## 🔗 Mari Terhubung
+<h3 align="center">🔗 Mari Terhubung</h3>
 
 <p align="center">
-  <a href="mailto:icanali5233@gmail.com"><img src="https://img.shields.io/badge/Email-0066ff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/m-ichsan-ali-b0ab00317"><img src="https://img.shields.io/badge/LinkedIn-0066ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/m.ichsanali"><img src="https://img.shields.io/badge/Instagram-0066ff?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:icanali5233@gmail.com"><img src="https://img.shields.io/badge/Email-icanali5233@gmail.com-0066ff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/m-ichsan-ali-b0ab00317"><img src="https://img.shields.io/badge/LinkedIn-M._Ichsan_Ali-0066ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/m.ichsanali"><img src="https://img.shields.io/badge/Instagram-m.ichsanali-0066ff?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 ---
 
 <p align="center">
+  <br />
   <i>"Belajar sedikit demi sedikit, commit setiap hari."</i>
   <br /><br />
   <a href="#top">
