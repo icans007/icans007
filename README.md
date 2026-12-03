@@ -3,7 +3,7 @@
 <code>icans007@GitHub:~$ cat README.md</code>
 
 <p align="center">
-  <img src="assets/banner.png" alt="M. Ichsan Ali" />
+  <img src="assets/banner.jpg" alt="M. Ichsan Ali" />
   <a href="#tentang-saya">Tentang</a> •
   <a href="#yang-saya-kerjakan">Yang Saya Kerjakan</a> •
   <a href="#proyek">Proyek</a> •
