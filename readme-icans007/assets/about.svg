@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="320" viewBox="0 0 540 320">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;fill:#1f2328}
+.h{font-size:26px;font-weight:600}
+.b{font-weight:700}
+.rule{stroke:#d1d9e0;stroke-width:1}
+.dot{fill:#0066ff}
+
+@media (prefers-color-scheme:dark){text{fill:#e6edf3}.rule{stroke:#3d444d}}
+</style>
+<text class="h" x="24" y="48">Hai, saya Ichsan! 👋</text>
+<line class="rule" x1="24" x2="532" y1="62" y2="62"/>
+<text x="24" y="90" xml:space="preserve"><tspan>Saya </tspan><tspan class="b">mahasiswa</tspan><tspan> </tspan><tspan class="b">Informatika</tspan><tspan> </tspan><tspan class="b">di</tspan><tspan> </tspan><tspan class="b">Universitas</tspan><tspan> </tspan><tspan class="b">Dinamika</tspan><tspan> </tspan><tspan class="b">Bangsa,</tspan></text>
+<text x="24" y="114" xml:space="preserve"><tspan class="b">Jambi</tspan><tspan>, yang tertarik pada </tspan><tspan class="b">Data</tspan><tspan> </tspan><tspan class="b">Science,</tspan><tspan> </tspan><tspan class="b">Deep</tspan><tspan> </tspan><tspan class="b">Learning,</tspan><tspan> </tspan><tspan class="b">dan</tspan></text>
+<text x="24" y="138" xml:space="preserve"><tspan class="b">Cloud</tspan><tspan> </tspan><tspan class="b">Computing</tspan><tspan>.</tspan></text>
+<text x="24" y="176" xml:space="preserve"><tspan>Saya suka </tspan><tspan class="b">mengubah</tspan><tspan> </tspan><tspan class="b">data</tspan><tspan> </tspan><tspan class="b">menjadi</tspan><tspan> </tspan><tspan class="b">insight</tspan><tspan> dan membangun proyek</tspan></text>
+<text x="24" y="200" xml:space="preserve"><tspan>yang benar-benar bisa dipakai, dari analisis data sampai</tspan></text>
+<text x="24" y="224" xml:space="preserve"><tspan>aplikasi web.</tspan></text>
+<text x="24" y="262" xml:space="preserve"><tspan>Fokus utama saya </tspan><tspan class="b">Python</tspan><tspan> </tspan><tspan class="b">dan</tspan><tspan> </tspan><tspan class="b">Jupyter</tspan><tspan> </tspan><tspan class="b">Notebook</tspan><tspan>, dan saya juga</tspan></text>
+<text x="24" y="286" xml:space="preserve"><tspan>membuat aplikasi web dengan </tspan><tspan class="b">PHP</tspan><tspan> </tspan><tspan class="b">&amp;</tspan><tspan> </tspan><tspan class="b">MySQL</tspan><tspan>.</tspan></text>
+</svg>
